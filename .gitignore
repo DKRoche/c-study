@@ -1,0 +1,20 @@
+# Visual Studio cache and local settings
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Build products
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.exe
